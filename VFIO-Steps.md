@@ -89,4 +89,4 @@ Your GPU should have `Kernel driver in us: vfio-pci` (like this output):
 
 ```
 ## Step 5 - Done
-If you have got this far, you are finished with setting up the VFIO drivers. You can now move onto the section about configuring `Virt-Manager`.
+If you have got this far, you are finished with setting up the VFIO drivers. You can now move onto the section about [configuring virtual machines and Virt-Manager](https://github.com/rmayobre/PopOs-VFIO-Tutorial/wiki/Configuring-VMs-and-Virt-Manager).
