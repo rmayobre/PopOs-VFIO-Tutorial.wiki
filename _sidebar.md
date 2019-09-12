@@ -1,5 +1,5 @@
 # Windows 10 VFIO Tutorial
-1. [Intro](https://github.com/rmayobre/PopOs-VFIO-Tutorial/wiki)
+1. [Home](https://github.com/rmayobre/PopOs-VFIO-Tutorial/wiki)
 2. [Hardware Configurations](https://github.com/rmayobre/PopOs-VFIO-Tutorial/wiki/Hardware)
 3. [VFIO Attachment](https://github.com/rmayobre/PopOs-VFIO-Tutorial/wiki/VFIO-Steps)
 4. [Virtual Machine Configurations](https://github.com/rmayobre/PopOs-VFIO-Tutorial/wiki/Configuring-VMs-and-Virt-Manager)
