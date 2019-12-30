@@ -1,4 +1,4 @@
-# Welcome to the Pop!_OS VFIO wiki!
+# Welcome to the Wiki!
 This wiki will guide you through the proper steps to setting up your Pop!_OS for VFIO pass-through and virtualization. By the end of this tutorial, your computer will be able to run Pop!_OS as the host computer and a second option guest computer running at near-native performance.
 ## Notices and Prerequisites
 * Hardware virtualization (Intel VT-x/AMD-V) and IOMMU must be turn on in your UEFI/BIOS.
