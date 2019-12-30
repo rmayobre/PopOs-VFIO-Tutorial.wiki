@@ -1,4 +1,4 @@
-# Pop!_OS VFIO and GPU Passthrough
+# VFIO and GPU Passthrough
 1. [Home](https://github.com/rmayobre/PopOs-VFIO-Tutorial/wiki)
 2. [Hardware Configurations](https://github.com/rmayobre/PopOs-VFIO-Tutorial/wiki/Hardware)
 3. [VFIO Attachment](https://github.com/rmayobre/PopOs-VFIO-Tutorial/wiki/VFIO-Steps)
