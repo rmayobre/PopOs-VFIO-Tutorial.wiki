@@ -115,4 +115,4 @@ Select your GPU you wish to passthrough. Then do this again for your GPU's audio
 If you are attaching a PCIe USB hub to the KVM, makse sure to repeat this step for that device as well.
 
 # Next
-Continue to [Windows 10 Setup and Install](https://github.com/rmayobre/PopOs-VFIO-Tutorial/wiki/Windows-10-Setup-and-Install)
+Click `Begin installation` and continue to [Windows 10 Setup and Install](https://github.com/rmayobre/PopOs-VFIO-Tutorial/wiki/Windows-10-Setup-and-Install)
