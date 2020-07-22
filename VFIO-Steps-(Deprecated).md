@@ -1,3 +1,6 @@
+# WARNING - This method no longer works on Pop!_OS 20.04 LTS
+Please try this method, unless you know what you are doing - [link](https://github.com/rmayobre/PopOs-VFIO-Tutorial/wiki/VFIO-Steps-(Version-20.04-LTS))
+
 ## Step 1 - Install the required software
 You will need `QEMU`, `Virt-Manager`, as well as some packages.
 Run this line:
