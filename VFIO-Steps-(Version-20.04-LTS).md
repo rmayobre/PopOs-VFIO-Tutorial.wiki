@@ -45,3 +45,6 @@ Once your computer is rebooted, run `lspci -vnn` and check if your GPU is using 
 	Kernel driver in use: vfio-pci
 	Kernel modules: snd_hda_intel
 ```
+
+## Still not working?
+If you run into any troubles using these instructions, try this video as it provides a shell script to do most of the work for you - [link](https://www.youtube.com/watch?v=HBEqGHCd8hk)
