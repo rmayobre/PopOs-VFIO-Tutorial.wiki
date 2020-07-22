@@ -1,4 +1,3 @@
-# VFIO Steps (Version 20.04 LTS)
 As of version 20.04 LTS, Ubuntu has decided to make the VFIO drivers built-in to the default kernel instead of a module. This has made VFIO much easier in most cases, however, if you wish to perform a VFIO pass-through with two GPUs that are the same model you may run into trouble. You can still do VFIO pass-through with identical GPUs, but you will have to load a different kernel that has VFIO loaded as a module. I will not be going into details on how to do this, sorry for the inconvenience.
 
 ## Step 1 - Look up PCI devices by ID
